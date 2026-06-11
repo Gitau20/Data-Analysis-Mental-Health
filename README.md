@@ -1,21 +1,39 @@
-# Data-Analysis-Ministry-Of-Health
+# PUBLIC HEALTH DATA ANALYSIS - MINISTRY OF HEALTH KENYA
+
+Clinical and system-level data analysis to support evidence-based decision making in Kenya's health sector.
+
+Three applied projects using real hospital and survey data from Machakos Level 5 Hospital and the national mental health landscape - covering infant mortality, mental health systems mapping, and HIV-associated depression.
+
+## Skills Demonstrated
+'Python' 'pandas' 'statsmodels' 'matplotlib' 'seaborn' 'data cleaning' 'exploratory data analysis' 'health systems mapping''clinical data analysis' 'public health policy'
+
 ## Project 1: Uncovering preventable clinical risk pathways in infant mortality (2020-2025)
 
-This project analyzes paediatric clinical data from Machakos Level 5 Hospital to investigate the relationship between traditional gum scrubbing practices and infant mortality outcomes.
+{View Notebook - https://github.com/Gitau20/Data-Analysis-Ministry-Of-Health/blob/main/Gum_Scrubbing_and_Scepsis_Analysis.ipynb}
 
-Using discharge and mortality records from 2020–2025, the analysis identifies a sharp rise in deaths, with mortality tripling over the six-year period. A key finding is the strong association between gum scrubbing and septic shock, with over 90% of related mortality cases involving septic complications. The study also highlights a critical risk window among infants aged 7–12 months and identifies seasonal mortality peaks, particularly in July.
+**Context:** Paediatric ward clinical data, Machakos Level 5 Hospital  
+**Tools:** Python, pandas, matplotlib, seaborn
+**Key Findings:**
+- Infant mortality **tripled** over the six-year period
+- Over **90% of gum scrubbing-related deaths** involved septic complications
+- Critical risk window identified: infants aged **7–12 months**
+- Seasonal mortality peak identified in **July**
+- Significant data quality gaps uncovered: underreported discharges, missing geographic data
 
-Beyond clinical insights, the project uncovers significant data quality gaps, including underreported discharges and missing geographic data, which affect interpretation and decision-making.
+**Recommendations:**
+- Early sepsis intervention protocols
+- Targeted caregiver education on traditional practices
+- Improved clinical documentation standards
+- Stronger data systems for public health planning
 
-The analysis provides actionable recommendations for:
+> *Data note: All patient data used in this analysis was fully anonymised in compliance with hospital data governance protocols.*
 
-Early sepsis intervention protocols
-Targeted caregiver education
-Improved clinical documentation practices
-Strengthening data systems for public health planning
+<img width="1916" height="1080" alt="image" src="https://github.com/user-attachments/assets/e8c30fb0-6a29-4a0b-8f8b-1736e96249d4" />
+https://github.com/Gitau20/Data-Analysis-Ministry-Of-Health/blob/6cae3b7322c63e4acca886d1989e19608e3b1375/Mortality%20Trend.JPG
+![image alt](<img width="1916" height="1080" alt="image" src="https://github.com/user-attachments/assets/e8c30fb0-6a29-4a0b-8f8b-1736e96249d4" />)
 
-📊 Tools used: Python, pandas, data visualization
-🏥 Context: Paediatric ward clinical data
+
+
 
 ## Project 2: Understanding the structure and gaps in mental health systems
 This project maps the mental health landscape by analyzing stakeholder roles, service coverage, financing structures, and system-wide gaps across the sector.
